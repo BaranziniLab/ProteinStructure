@@ -1,0 +1,26 @@
+{
+  "name": "proteinstructureagent",
+  "display_name": "ProteinStructureAgent",
+  "description": "MCP access to RCSB PDB, AlphaFold DB, UniProt, Foldseek-style metadata, and guarded local structure-analysis commands.",
+  "version": "0.1.0",
+  "entry_point": "proteinstructureagent",
+  "repository": "https://github.com/BaranziniLab/ProteinStructureAgent",
+  "license": "Apache-2.0",
+  "tools_count": 6,
+  "env_vars": [
+    {
+      "key": "PROTEIN_STRUCTURE_LOG_LEVEL",
+      "required": false,
+      "auto_propagate": true,
+      "default": "INFO",
+      "description": "Logging level",
+      "secret": false
+    }
+  ],
+  "skills": [
+    {
+      "name": "protein-structure-databases",
+      "description": "Use ProteinStructureAgent for protein structure resources workflows, provenance, and guarded tool/API access."
+    }
+  ]
+}
