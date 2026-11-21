@@ -1,21 +1,33 @@
 ---
 name: protein-structure-databases
-description: Use ProteinStructureAgent when working with protein structure resources data, APIs, local tools, provenance, or reproducibility checks from inside BioRouter.
-license: Apache-2.0
-user-invocable: false
+description: "How to call ProteinStructureAgent's tools to read structure and sequence records."
 ---
 
-# ProteinStructureAgent Skill
+# Calling ProteinStructureAgent
 
-Use this extension to retrieve structure metadata, verify identifiers, plan structure comparisons, and run local structure tools only with explicit approval.
+This skill says how to call the ProteinStructureAgent extension's tools. For the method itself, use the BAAM skill `structural-biology`.
 
-## Operating rules
+## Tools
 
-- Start with `get_proteinstructureagent_status` to confirm configured API targets, optional credentials, and command availability.
-- Use `list_proteinstructureagent_api_targets` before constructing API paths.
-- Prefer read-only `GET` API calls while exploring.
-- Do not use mutation-capable API methods unless the user explicitly approves the exact platform, resource, and expected side effect.
-- Use `plan_proteinstructureagent_command` before local or remote execution.
-- Do not run `run_proteinstructureagent_command` unless the user has approved the exact command, arguments, working directory, and side effects.
-- Preserve accession IDs, DOIs, PMIDs, PMCID, versions, timestamps, file paths, command lines, and URLs in final reports.
-- Never print API tokens, passwords, bearer headers, cookies, SSH keys, or session secrets.
+- `proteinstructure_status`: shows which targets are configured, their routes and which settings are present. It never shows a value and makes no network call.
+- `proteinstructure_get`: reads from a target. It sends `GET`, or `POST` on routes declared as reads, and is marked read only, so Biorouter's Smart approval runs it without asking.
+
+## Targets
+
+| Target | Base URL | Credential | Reads | Writes |
+| --- | --- | --- | --- | --- |
+| `rcsb` | `https://data.rcsb.org/rest/v1` | none | GET `/**` | none |
+| `rcsb_search` | `https://search.rcsb.org/rcsbsearch/v2` | none | GET `/query`, POST `/query` | none |
+| `alphafold` | `https://alphafold.ebi.ac.uk/api` | none | GET `/**` | none |
+| `uniprot` | `https://rest.uniprot.org` | none | GET `/**` | none |
+
+## Rules
+
+- Call `proteinstructure_status` first. It shows which targets are configured and which
+  settings are missing, without showing any value.
+- Pass `path` relative to the target's base URL, for example `/core/entry/4HHB`. Put
+  query values in `query`, not in the path.
+- A full URL is accepted only on the target's own host. The extension refuses any
+  other host, so do not try to reach other services through it.
+- Never put a credential in a tool argument. The extension attaches it.
+- This extension is read only: it has no write tool.

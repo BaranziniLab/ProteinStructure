@@ -1,0 +1,59 @@
+{
+  "kit_spec": 1,
+  "service": "proteinstructure",
+  "service_title": "protein structure databases",
+  "kind": "adapter",
+  "log_level_env": "PROTEIN_STRUCTURE_LOG_LEVEL",
+  "instructions": "ProteinStructureAgent is read only and needs no key. For the RCSB search API send a POST to /query on the rcsb_search target with the search request as json_body.",
+  "targets": [
+    {
+      "name": "rcsb",
+      "title": "RCSB PDB Data API",
+      "base_url": "https://data.rcsb.org/rest/v1",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/core/entry/4HHB"
+      ]
+    },
+    {
+      "name": "rcsb_search",
+      "title": "RCSB PDB Search API",
+      "base_url": "https://search.rcsb.org/rcsbsearch/v2",
+      "get_routes": [
+        "/query"
+      ],
+      "read_post_routes": [
+        "/query"
+      ],
+      "examples": [
+        "/query"
+      ]
+    },
+    {
+      "name": "alphafold",
+      "title": "AlphaFold Protein Structure Database",
+      "base_url": "https://alphafold.ebi.ac.uk/api",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/prediction/P69905"
+      ]
+    },
+    {
+      "name": "uniprot",
+      "title": "UniProt REST API",
+      "base_url": "https://rest.uniprot.org",
+      "get_routes": [
+        "/**"
+      ],
+      "examples": [
+        "/uniprotkb/P69905.json"
+      ]
+    }
+  ],
+  "id": "proteinstructureagent",
+  "display_name": "ProteinStructureAgent"
+}
