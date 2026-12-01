@@ -1,8 +1,8 @@
 {
   "name": "proteinstructureagent",
-  "display_name": "ProteinStructureAgent",
+  "display_name": "Protein Structures",
   "description": "Read protein structure and sequence resources from RCSB PDB, AlphaFold DB and UniProt. Read only, no key needed.",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "entry_point": "proteinstructureagent",
   "repository": "https://github.com/BaranziniLab/ProteinStructureAgent",
   "license": "Apache-2.0",
@@ -22,5 +22,10 @@
       "name": "protein-structure-databases",
       "description": "How to call ProteinStructureAgent's tools to read structure and sequence records."
     }
-  ]
+  ],
+  "credits": {
+    "origin": "in-house",
+    "line": "Made by the Baranzini Lab (Wanjun Gu, UCSF).",
+    "curated_by": "Curated and organized by Wanjun Gu, Baranzini Lab, UCSF."
+  }
 }
