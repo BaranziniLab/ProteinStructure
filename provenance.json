@@ -1,0 +1,152 @@
+{
+  "kit_provenance": 1,
+  "copyright": "Copyright 2026 Baranzini Lab, University of California, San Francisco",
+  "source": {
+    "origin": "in-house",
+    "upstreams": [
+      {
+        "kind": "package",
+        "repo": "PrefectHQ/fastmcp",
+        "display": "FastMCP",
+        "url": "https://github.com/PrefectHQ/fastmcp",
+        "path": null,
+        "commit": null,
+        "version": "4.2.3",
+        "licence": "Apache-2.0",
+        "copyright": null,
+        "copyright_note": "its LICENSE (the wheel's, read at 4.2.3 and 4.2.4, the same text) is the Apache License 2.0 with no holder named; its README credits Prefect as the team that builds it",
+        "credit": "Prefect",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency: the MCP server framework the adapter runs on",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "encode/httpx",
+        "display": "HTTPX",
+        "url": "https://github.com/encode/httpx",
+        "path": null,
+        "commit": null,
+        "version": "0.28.1",
+        "licence": "BSD-3-Clause",
+        "copyright": "Copyright © 2019, [Encode OSS Ltd](https://www.encode.io/).",
+        "copyright_note": "licence read at 0.28.1, the wheel's LICENSE.md",
+        "credit": "Encode OSS Ltd",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency: the HTTP client the kit's safe_http sends every request with",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "pydantic/pydantic",
+        "display": "Pydantic",
+        "url": "https://github.com/pydantic/pydantic",
+        "path": null,
+        "commit": null,
+        "version": "2.13.4",
+        "licence": "MIT",
+        "copyright": "Copyright (c) 2017 to present Pydantic Services Inc. and individual contributors.",
+        "copyright_note": "licence read at 2.13.4, the wheel's LICENSE",
+        "credit": "Pydantic Services Inc. and individual contributors",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency: the schemas of the tools' arguments",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      },
+      {
+        "kind": "package",
+        "repo": "modelcontextprotocol/python-sdk",
+        "display": "MCP Python SDK",
+        "name": "mcp",
+        "url": "https://github.com/modelcontextprotocol/python-sdk",
+        "path": null,
+        "commit": null,
+        "version": "2.3.0",
+        "licence": "MIT",
+        "copyright": "Copyright (c) 2024 Anthropic, PBC",
+        "copyright_note": "licence read at 2.3.0, the wheel's LICENSE (the PyPI package is mcp); its package metadata names Model Context Protocol a Series of LF Projects, LLC. as author",
+        "credit": "Anthropic, PBC",
+        "people": [],
+        "use": [
+          "dependency"
+        ],
+        "what": "Python dependency: the MCP types (mcp.types) the kit's tools return and annotate; FastMCP installs it",
+        "files": [],
+        "via": null,
+        "upstream_notice": false,
+        "owner": "external",
+        "taken": null
+      }
+    ],
+    "ideas_from": [],
+    "data_and_services": [
+      {
+        "kind": "service",
+        "name": "RCSB PDB Data API (data.rcsb.org/rest/v1)",
+        "url": "https://data.rcsb.org/rest/v1",
+        "terms": "The wwPDB makes the data files in the PDB archive available under the CC0 1.0 Universal Public Domain Dedication, and RCSB PDB's programmatic APIs serve their data under the same licence unless it comes from an integrated external resource, whose provider's terms then apply; RCSB PDB encourages users to attribute the original authors of the structure data (https://www.rcsb.org/pages/policies and https://www.rcsb.org/pages/usage-policy, read 2026-11-29)",
+        "credit": "RCSB Protein Data Bank",
+        "cite": "H.M. Berman, J. Westbrook, Z. Feng, G. Gilliland, T.N. Bhat, H. Weissig, I.N. Shindyalov, P.E. Bourne. The Protein Data Bank. Nucleic Acids Research 28: 235-242 (2000). doi:10.1093/nar/28.1.235, with the URL RCSB.org (RCSB PDB's citation policy, https://www.rcsb.org/pages/policies, read 2026-11-29)",
+        "how": "read at run time"
+      },
+      {
+        "kind": "service",
+        "name": "RCSB Search API (search.rcsb.org/rcsbsearch/v2)",
+        "url": "https://search.rcsb.org/rcsbsearch/v2",
+        "terms": "The wwPDB makes the data files in the PDB archive available under the CC0 1.0 Universal Public Domain Dedication, and RCSB PDB's programmatic APIs serve their data under the same licence unless it comes from an integrated external resource, whose provider's terms then apply; RCSB PDB encourages users to attribute the original authors of the structure data (https://www.rcsb.org/pages/policies and https://www.rcsb.org/pages/usage-policy, read 2026-11-29)",
+        "credit": "RCSB Protein Data Bank",
+        "cite": "H.M. Berman, J. Westbrook, Z. Feng, G. Gilliland, T.N. Bhat, H. Weissig, I.N. Shindyalov, P.E. Bourne. The Protein Data Bank. Nucleic Acids Research 28: 235-242 (2000). doi:10.1093/nar/28.1.235, with the URL RCSB.org (RCSB PDB's citation policy, https://www.rcsb.org/pages/policies, read 2026-11-29)",
+        "how": "read at run time"
+      },
+      {
+        "kind": "service",
+        "name": "AlphaFold DB API (alphafold.ebi.ac.uk/api)",
+        "url": "https://alphafold.ebi.ac.uk/api",
+        "terms": "AlphaFold DB structural predictions are published for broad open use; terms: https://alphafold.ebi.ac.uk/faq (as BioMCP 0.9.3's source inventory records it, reviewed 2026-09-27)",
+        "credit": "EMBL-EBI and Google DeepMind",
+        "cite": null,
+        "how": "read at run time"
+      },
+      {
+        "kind": "service",
+        "name": "UniProt REST (rest.uniprot.org)",
+        "url": "https://rest.uniprot.org",
+        "terms": "UniProt applies the Creative Commons Attribution 4.0 International (CC BY 4.0) licence to all copyrightable parts of its databases, makes no warranties about the data and notes that some of it may be covered by patents or other rights (https://www.uniprot.org/help/license, read 2026-11-29)",
+        "credit": "UniProt Consortium",
+        "cite": "The UniProt Consortium. UniProt: the Universal Protein Knowledgebase in 2025. Nucleic Acids Res. 53:D609–D617 (2025). doi:10.1093/nar/gkae1010 (UniProt's How to cite us, https://www.uniprot.org/help/publications, read 2026-11-29)",
+        "how": "read at run time"
+      }
+    ],
+    "references": [],
+    "refused_sources": [],
+    "changes": null,
+    "built_with": "brxt-adapter-kit 1.1.0"
+  },
+  "contributors": [
+    {
+      "name": "Wanjun Gu",
+      "affiliation": "Baranzini Lab, UCSF",
+      "role": "author"
+    }
+  ]
+}

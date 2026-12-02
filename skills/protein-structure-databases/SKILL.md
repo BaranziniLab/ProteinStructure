@@ -3,9 +3,9 @@ name: protein-structure-databases
 description: "How to call ProteinStructureAgent's tools to read structure and sequence records."
 ---
 
-# Calling ProteinStructureAgent
+# Calling Protein Structures
 
-This skill says how to call the ProteinStructureAgent extension's tools. For the method itself, use the BAAM skill `structural-biology`.
+This skill says how to call the Protein Structures extension's tools. For the method itself, use the BAAM skill `structural-biology`.
 
 ## Tools
 
