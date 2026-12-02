@@ -2,7 +2,7 @@
   "name": "proteinstructureagent",
   "display_name": "Protein Structures",
   "description": "Read protein structure and sequence resources from RCSB PDB, AlphaFold DB and UniProt. Read only, no key needed.",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "entry_point": "proteinstructureagent",
   "repository": "https://github.com/BaranziniLab/ProteinStructureAgent",
   "license": "Apache-2.0",
